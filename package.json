@@ -1,0 +1,19 @@
+{
+  "name": "luckyzone-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "express": "^5.2.1",
+    "node-cron": "^4.2.1",
+    "xlsx": "^0.18.5"
+  }
+}
